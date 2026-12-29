@@ -11,6 +11,8 @@
     <!-- Loading CSS and JavaScript Files -->
     <link rel="stylesheet" href="/stylesheets/style.css">
     <link rel="stylesheet" href="/stylesheets/navbar.css">
+    <link rel="stylesheet" href="/stylesheets/projects.css">
+    <link rel="stylesheet" href="/stylesheets/travel.css">
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/assets/icons/Winglet.svg">
@@ -41,28 +43,81 @@
             <!-- About Text -->
             <div class="about-content">
                 <p>
-                    I'm a UC Berkeley Mechanical Engineering Graduate. 
+                    I'm a UC Berkeley Mechanical Engineering graduate student.
                 </p>
                 <p>
-                    During my studies, I served as the Avionics lead for Aerospace SAE at UC Berkeley where I worked on the propulsion and telemetry systems. Additionally, I was a teaching assistant instructing engineering courses focused on hardware integration and embedded development.
+                    At Berkeley, I'm a teaching assistant for engineering courses focused on hardware integration and embedded development. Additionally, I've served as the Avionics Lead for Aerospace SAE at UC Berkeley where I worked on the propulsion and telemetry systems.
                 </p>
-
                 <p>
                     Feel free to view my <a href="/assets/Panithan_Lertsuntivit_Experience.pdf" target="_blank">experiences here</a>.
                 </p>
-                </div>
+            </div>
         </div>
 
-        <div class="about-container fade-in-section">
-            <div>
-                <!-- Recreation -->
-                <p>
-                    When possible, I love to travel and try new types of food with friends. Curious about my travels? Check out the travel page to see my adventures! 
-                </p>
-                <p>
-                    Or feel free to browse through my website to see what I've done. 
-                </p>
+        <!-- Featured Projects -->
+        <h2 class="section-divider fade-in-section">Featured Projects</h2>
+        <section class="featured-projects">
+            <!-- Thrust Test Rig -->
+            <a class="project-card fade-in-section" href="/projects/thrust-test-rig.html">
+                <div class="project-content">
+                    <h3 class="project-name">
+                        Thrust Test Rig
+                    </h3>
+                    <p class="project-description">
+                        Designed, machined, and wired a propeller thrust test rig for Aerospace SAE at Berkeley. Conducted test protocols that realized a ~20% gain in thrust.
+                    </p>
+                </div>
+
+                <div class="project-image-container">
+                    <img class="project-image" src="/assets/projects/thrust_test_rig.webp" alt="Thrust Test Rig" loading="lazy">
+                </div>
+            </a>
+
+            <!-- Real-Time Plotter -->
+            <a class="project-card fade-in-section" href="/projects/real-time-plotter.html">
+                <div class="project-content">
+                    <h3 class="project-name">
+                        Real-Time Plotter
+                    </h3>
+                    <p class="project-description">
+                        Built a networked 2-axis pen plotter using ESP-IDF and LabVIEW. Utilized multitasking to stream coordinate paths through TCP/IP and implement real-time motor actuation.
+                    </p>
+                </div>
+
+                <div class="project-image-container">
+                    <img class="project-image" src="/assets/projects/Real-Time Plotter.webp" alt="Real-Time Plotter" loading="lazy">
+                </div>
+            </a>
+
+            <!-- Wall Climbing Vehicle -->
+            <a class="project-card fade-in-section" href="/projects/wall-climbing-vehicle.html">
+                <div class="project-content">
+                    <h3 class="project-name">
+                        Wall Climbing Vehicle
+                    </h3>
+                    <p class="project-description">
+                        Engineered a lightweight wall-climbing vehicle by optimizing a laser-cut plywood and PLA chassis. Prioritized a wood-focused frame for rapid prototyping and weight targets (548g total).
+                    </p>
+                </div>
+
+                <div class="project-image-container">
+                    <img class="project-image" src="/assets/projects/Wall Climbing Vehicle.webp" alt="Wall Climbing Vehicle" loading="lazy">
+                </div>
+            </a>
+
+            <div class="section-cta-wrapper fade-in-section">
+                <a class="section-cta" href="/projects/">View All Projects &rarr;</a>
             </div>
+        </section>
+
+        <!-- Travel Highlights -->
+        <h2 class="section-divider fade-in-section">Travel Highlights</h2>
+        <p class="section-intro fade-in-section">When possible, I love to travel and try new types of food with friends.</p>
+        <section id="random-highlights" class="highlights-container fade-in-section">
+            <!-- 3 randomized travel cards injected by /scripts/travel-highlights.js -->
+        </section>
+        <div class="section-cta-wrapper fade-in-section">
+            <a class="section-cta" href="/travel/">Explore More Travels &rarr;</a>
         </div>
         
     </main>
@@ -82,6 +137,7 @@
     <script src="/scripts/update-date.js"></script>
     <script src="/scripts/typing.js"></script>
     <script src="/scripts/fade-in.js"></script>
+    <script src="/scripts/travel-highlights.js"></script>
     <script>
         // Native Vanilla JS fetch
         document.addEventListener("DOMContentLoaded", () => {

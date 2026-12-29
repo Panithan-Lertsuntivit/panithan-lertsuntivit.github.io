@@ -22,6 +22,7 @@
     text-align: center;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
 }
 
 .highlight-image {
@@ -61,8 +62,8 @@
 /* --- Timeline / Articles Section --- */
 .section-divider {
     text-align: left;
-    margin-top: 2rem;
-    margin-bottom: 1.5rem;
+    max-width: 900px;
+    margin: 2rem auto 1.5rem auto;
     color: #27489a;
     border-bottom: 2px solid #f0f3ff;
     padding-bottom: 10px;
@@ -111,4 +112,79 @@
     .article-date {
         font-size: 0.9rem;
     }
+}
+
+/* --- Travel Image Lightbox Modal --- */
+.lightbox-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.lightbox-modal.is-open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.lightbox-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 90vw;
+    max-height: 90vh;
+}
+
+.lightbox-image {
+    max-width: 90vw;
+    max-height: 80vh;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+}
+
+.lightbox-caption {
+    margin-top: 14px;
+    text-align: center;
+    color: #FFFDFC;
+}
+
+.lightbox-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 4px 0;
+}
+
+.lightbox-subtitle {
+    font-size: 1rem;
+    color: #e0e0e0;
+    margin: 0;
+}
+
+.lightbox-close {
+    position: fixed;
+    top: 18px;
+    right: 24px;
+    background: none;
+    border: none;
+    color: #FFFDFC;
+    font-size: 2.5rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 4px 10px;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.lightbox-close:hover {
+    color: #5992F5;
+    transform: scale(1.1);
 }

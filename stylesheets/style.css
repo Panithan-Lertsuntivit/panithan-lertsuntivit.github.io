@@ -57,11 +57,11 @@ html, body {
 /* Profile Picture */
 .about-image-wrapper {
     flex-shrink: 0; /* Prevent the image container from shrinking */
-    width: 250px; /* Fixed width for the image container */
-    height: 250px; /* Fixed height to make it square */
+    width: 225px; /* Fixed width for the image container */
+    height: 225px; /* Fixed height to make it square */
     border-radius: 50%; /* Make the image container circular */
     overflow: hidden; /* Hide any parts of the image that go outside the circle */
-    border: 3px solid #007bff; /* Optional: a blue border around the circular image */
+    border: 3px solid #5992F5; /* Blue border around the circular image */
     display: flex; /* Use flex to center the image if it doesn't perfectly fill */
     justify-content: center;
     align-items: center;
@@ -81,6 +81,39 @@ html, body {
     line-height: 1.5; /* Improve readability of paragraphs */
 }
 
+
+/* - - - - - Section Intro & CTA Links - - - - - */
+.section-intro {
+    color: #555;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin: 0 auto 1.5rem auto;
+    max-width: 700px;
+}
+
+.section-cta-wrapper {
+    text-align: center;
+    margin: 0.5rem auto 2.5rem auto;
+}
+
+.section-cta {
+    display: inline-block;
+    padding: 10px 24px;
+    background-color: #f0f3ff;
+    color: #27489a;
+    border: 2px solid #27489a;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.section-cta:hover {
+    background-color: #27489a;
+    color: #FFFDFC;
+    transform: translateY(-2px);
+}
 
 /* - - - - - - - - - - Footer - - - - - - - - - - */
 footer {

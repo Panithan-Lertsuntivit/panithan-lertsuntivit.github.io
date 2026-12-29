@@ -4,11 +4,11 @@
     /* Card Sizing */
     display: flex;
     width: 90%;
-    max-width: 900px;
+    max-width: 780px;
 
     /* Color and Style */
     background-color: #FFFDFC;
-    border: 5px solid #27489a;
+    border: 3px solid #27489a;
     border-radius: 15px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     
@@ -21,10 +21,16 @@
 
     text-decoration: none; 
     color: inherit;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .project-card:hover {
-    transform: scale(1.01);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.project-card:hover .project-name {
+    color: #5992F5;
 }
 
 .project-content {
@@ -32,6 +38,7 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    text-align: left;
 }
 
 .project-name-link {
@@ -48,6 +55,7 @@
     color: #27489a;
     margin-top: 0;
     margin-bottom: 10px;
+    transition: color 0.2s ease;
 }
 
 .project-description {
@@ -78,10 +86,10 @@
 }
 
 .project-image-container {
-    width: 200px;
-    height: 200px;
+    width: 165px;
+    height: 165px;
     /* Updated: Navy blue background for the "canvas" */
-    background-color: #5992F5; /* Navy Blue */
+    background-color: #27489a; /* Navy Blue */
     display: flex;
     justify-content: center; /* Center image horizontally */
     align-items: center;     /* Center image vertically */
@@ -92,7 +100,7 @@
     background-repeat: no-repeat;
     box-sizing: border-box; /* Include padding in the width/height calculation */
 	
-	border-radius: 10px;
+	border-radius: 9px;
 }
 
 .project-image {
@@ -114,8 +122,8 @@
     }
 
     .project-image-container {
-        width: 120px;
-        height: 120px; 
+        width: 150px;
+        height: 150px; 
         margin: 0 auto 0 auto;
     }
 
