@@ -8,8 +8,8 @@
     /* Define 4 rows for the layout */
     grid-template-rows: auto auto auto auto;
     /* General styling for the card container */
-    background-color: #fff; /* White background for the entire card */
-    border: 3px solid #007bff; /* Example border, adjust as needed */
+    background-color: #FFFDFC; /* White background for the entire card */
+    border: 2px solid #27489a;
     border-radius: 15px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     padding: 20px; /* Internal spacing for the card */
@@ -35,7 +35,7 @@
     justify-content: center;
     align-items: center;
     overflow: hidden;
-    background-color: #000080;
+    background-color: #27489a;
     border-radius: 10px;
 }
 
@@ -60,7 +60,7 @@
 
 .project-page-title {
     font-size: 2em;
-    color: #0056b3;
+    color: #27489a;
     margin: 0 auto;
     line-height: 1.2;
 }
@@ -92,6 +92,7 @@
 
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 8px;
     margin: 10px auto;
     align-self: center;
@@ -125,21 +126,30 @@
 
 .project-external-link {
     display: inline-block;
-    background-color: #007bff;
-    color: #fff;
-    padding: 12px 25px;
-    border-radius: 8px;
+    padding: 10px 24px;
+    background-color: #f0f3ff;
+    color: #27489a;
+    border: 2px solid #27489a;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 600;
     text-decoration: none;
-    font-weight: bold;
-    transition: background-color 0.3s ease, transform 0.2s ease;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    box-sizing: border-box;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.project-external-link:hover {
+    background-color: #27489a;
+    color: #FFFDFC;
+    transform: translateY(-2px);
 }
 
 
 /* --- Image Card --- */
 .image-card {
     background-color: #fff;
-    border: 3px solid #ddd;
+    border: 1.5px solid #ddd;
     border-radius: 10px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
     padding: 20px;
@@ -202,7 +212,7 @@
 /* Modified to work within the new gallery layout */
 .subsection-image-card {
     background-color: #fff;
-    border: 3px solid #eee;
+    border: 1.5px solid #eee;
     border-radius: 10px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
     padding: 25px;
@@ -309,7 +319,7 @@
         padding: 15px; /* Adjust padding for smaller screens */
     }
 
-    .project-link-button { /* Now .project-external-link */
+    .project-external-link {
         padding: 10px 20px;
         font-size: 0.9em;
     }
@@ -360,6 +370,7 @@
 
     .hero-links-segment {
         flex-direction: column; /* Stack buttons */
+        align-items: center;
     }
     .project-external-link { /* Was project-link-button */
         width: 80%;
